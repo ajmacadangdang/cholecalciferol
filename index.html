@@ -1,0 +1,728 @@
+
+                        <!DOCTYPE html>
+                        <html lang="en">
+                        <head>
+                            <meta charset="UTF-8">
+                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+							<style>
+								body {
+									background-color: white; /* Ensure the iframe has a white background */
+								}
+
+								
+							</style>
+                        </head>
+                        <body>
+                            <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What is Cholecalciferol? — Cholecalciferol Toxicology</title>
+<style>
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --white:        #ffffff;
+    --sage:         #cbd2c8;
+    --teal:         #66b2b2;
+    --teal-dark:    #3d8a8a;
+    --teal-darker:  #2a6666;
+    --teal-light:   #e8f4f4;
+    --teal-mid:     #c2dede;
+    --sage-light:   #f0f2ef;
+    --sage-mid:     #e2e6e0;
+    --sage-dark:    #7a8878;
+    --text-dark:    #1a2e2e;
+    --text-mid:     #3d5452;
+    --text-light:   #607472;
+    --amber:        #c47d10;
+    --amber-light:  #fdf3e3;
+    --amber-border: #e8a020;
+    --amber-text:   #7a4d00;
+    --green-dark:   #1e6b45;
+    --green-light:  #eaf6ef;
+    --green-border: #52b788;
+    --green-text:   #1e6b45;
+    --red-dark:     #922b21;
+    --red-light:    #fdf0ef;
+    --red-border:   #e07070;
+    --red-text:     #7b2020;
+    --bg-page:      #f5f7f5;
+    --bg-card:      #ffffff;
+    --bg-deep:      #f0f4f4;
+    --border:       #dde3db;
+    --focus:        #66b2b2;
+  }
+
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg-page);
+    color: var(--text-dark);
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 32px 16px 48px;
+  }
+
+  .module-wrap {
+    width: 100%;
+    max-width: 820px;
+  }
+
+  /* ── Header ── */
+  .module-header {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+
+  .module-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal-dark);
+    background: var(--teal-light);
+    border: 1px solid var(--teal-mid);
+    padding: 4px 14px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+  }
+
+  .module-title {
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+
+  .module-subtitle {
+    font-size: 15px;
+    color: var(--text-light);
+    line-height: 1.65;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  /* ── Section Label ── */
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--teal-dark);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--teal-mid);
+  }
+
+  /* ── Flip Card Grid — 2 x 2 ── */
+  .flip-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  /* ── Flip Card ── */
+  .flip-card {
+    perspective: 900px;
+    height: 200px;
+    cursor: pointer;
+  }
+
+  .flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+    border-radius: 12px;
+  }
+
+  .flip-card.flipped .flip-inner {
+    transform: rotateY(180deg);
+  }
+
+  .flip-front,
+  .flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 18px;
+    text-align: center;
+  }
+
+  /* Front face */
+  .flip-front {
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .flip-card:hover .flip-front {
+    border-color: var(--teal);
+    box-shadow: 0 4px 12px rgba(102,178,178,0.15);
+  }
+
+  .flip-card:focus-visible {
+    outline: 2.5px solid var(--focus);
+    outline-offset: 3px;
+    border-radius: 12px;
+  }
+
+  .flip-front-accent {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    border-radius: 12px 12px 0 0;
+    background: linear-gradient(to right, var(--teal-dark), var(--teal));
+  }
+
+  .flip-icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .flip-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+    line-height: 1.3;
+  }
+
+  .flip-hint {
+    font-size: 11px;
+    color: var(--text-light);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .flip-hint-icon {
+    font-size: 13px;
+    color: var(--teal-dark);
+  }
+
+  /* Back face */
+  .flip-back {
+    background: var(--teal-light);
+    border: 1.5px solid var(--teal-mid);
+    transform: rotateY(180deg);
+    box-shadow: 0 2px 8px rgba(102,178,178,0.12);
+    justify-content: flex-start;
+    padding-top: 22px;
+  }
+
+  .flip-back-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--teal-darker);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+
+  .flip-back-text {
+    font-size: 13px;
+    color: var(--text-mid);
+    line-height: 1.6;
+    text-align: left;
+    width: 100%;
+  }
+
+  .flip-back-text strong { color: var(--text-dark); }
+  .flip-back-text .highlight { color: var(--teal-darker); font-weight: 700; }
+  .flip-back-text .warn      { color: var(--amber);        font-weight: 700; }
+  .flip-back-text .danger    { color: var(--red-dark);      font-weight: 700; }
+
+  .flip-back-close {
+    margin-top: auto;
+    font-size: 10px;
+    color: var(--teal-dark);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding-top: 10px;
+  }
+
+  /* ── Dose Bar ── */
+  .dose-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 28px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+
+  .dose-card-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--teal-darker);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .dose-bar-track {
+    height: 36px;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    margin-bottom: 10px;
+    border: 1px solid var(--border);
+  }
+
+  .dose-segment {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.04em;
+  }
+
+  .dose-segment.safe    { background: var(--green-border); flex: 2; }
+  .dose-segment.toxic   { background: var(--amber-border); flex: 2; }
+  .dose-segment.lethal  { background: var(--red-border);   flex: 3; }
+
+  .dose-markers {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--text-light);
+    margin-bottom: 14px;
+    padding: 0 2px;
+  }
+
+  .dose-legend {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .dose-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: var(--text-mid);
+  }
+
+  .dose-swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+
+  .dose-swatch.safe    { background: var(--green-border); }
+  .dose-swatch.toxic   { background: var(--amber-border); }
+  .dose-swatch.lethal  { background: var(--red-border); }
+
+  /* ── Callout ── */
+  .callout-amber {
+    background: var(--amber-light);
+    border: 1px solid rgba(232,160,32,0.3);
+    border-left: 3px solid var(--amber-border);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: var(--amber);
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .callout-amber strong { color: var(--amber-text); }
+
+  .callout-teal {
+    background: var(--teal-light);
+    border: 1px solid var(--teal-mid);
+    border-left: 3px solid var(--teal);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: var(--text-mid);
+    line-height: 1.6;
+    margin-bottom: 0;
+  }
+
+  .callout-teal strong { color: var(--text-dark); }
+
+  /* ── Sources Strip ── */
+  .sources-strip {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .source-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  .source-icon { font-size: 26px; flex-shrink: 0; }
+
+  .source-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+
+  .source-detail {
+    font-size: 12px;
+    color: var(--text-light);
+    line-height: 1.5;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 560px) {
+    .flip-grid     { grid-template-columns: 1fr; }
+    .flip-card     { height: 180px; }
+    .sources-strip { grid-template-columns: 1fr; }
+  }
+
+</style>
+</head>
+<body>
+
+<main class="module-wrap" role="main">
+
+  <!-- ── Header ── -->
+  <header class="module-header">
+    <div class="module-tag" role="doc-subtitle">Background</div>
+    <h1 class="module-title">What is Cholecalciferol?</h1>
+    <p class="module-subtitle">
+      Vitamin D3 — essential in small amounts, deadly in overdose.
+      Click each card to flip it and reveal key information about
+      this toxicant.
+    </p>
+  </header>
+
+  <!-- ── Flip Cards — 2 x 2 grid ── -->
+  <div class="section-label">Explore the Key Facts</div>
+
+  <div
+    class="flip-grid"
+    role="list"
+    aria-label="Cholecalciferol key facts — click each card to reveal information"
+  >
+
+    <!-- Card 1 — Rodenticide -->
+    <div
+      class="flip-card"
+      role="listitem"
+      tabindex="0"
+      aria-label="Rodenticide exposure route — click to flip"
+      onclick="flipCard(this)"
+      onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flipCard(this)}"
+    >
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div class="flip-front-accent" aria-hidden="true"></div>
+          <span class="flip-icon" aria-hidden="true">🐀</span>
+          <div class="flip-label">Rodenticide</div>
+          <div class="flip-hint">
+            <span class="flip-hint-icon" aria-hidden="true">↺</span>
+            Click to reveal
+          </div>
+        </div>
+        <div class="flip-back">
+          <div class="flip-back-title">Rodenticide Bait</div>
+          <div class="flip-back-text">
+            Products like <strong>Quintox®</strong> and
+            <strong>Rampage®</strong> contain high-dose cholecalciferol.
+            A single bait station contains enough to cause lethal toxicosis
+            in a medium-sized dog. Pets may ingest directly or via
+            <span class="highlight">relay toxicosis</span>
+            from eating a poisoned rodent.
+          </div>
+          <div class="flip-back-close" aria-hidden="true">click to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 — Vitamin Supplement -->
+    <div
+      class="flip-card"
+      role="listitem"
+      tabindex="0"
+      aria-label="Vitamin supplement exposure route — click to flip"
+      onclick="flipCard(this)"
+      onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flipCard(this)}"
+    >
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div class="flip-front-accent" aria-hidden="true"></div>
+          <span class="flip-icon" aria-hidden="true">💊</span>
+          <div class="flip-label">Vitamin Supplement</div>
+          <div class="flip-hint">
+            <span class="flip-hint-icon" aria-hidden="true">↺</span>
+            Click to reveal
+          </div>
+        </div>
+        <div class="flip-back">
+          <div class="flip-back-title">Vitamin D3 Supplements</div>
+          <div class="flip-back-text">
+            Human vitamin D3 supplements, fortified foods, and some
+            prescription veterinary formulations. Overdose most commonly
+            involves <strong>accidental ingestion of human supplements</strong>
+            or <span class="warn">miscalculated veterinary dosing</span>.
+            The therapeutic window is extremely narrow.
+          </div>
+          <div class="flip-back-close" aria-hidden="true">click to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 — Species at Risk -->
+    <div
+      class="flip-card"
+      role="listitem"
+      tabindex="0"
+      aria-label="Species at risk — click to flip"
+      onclick="flipCard(this)"
+      onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flipCard(this)}"
+    >
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div class="flip-front-accent" aria-hidden="true"></div>
+          <span class="flip-icon" aria-hidden="true">🐾</span>
+          <div class="flip-label">Species at Risk</div>
+          <div class="flip-hint">
+            <span class="flip-hint-icon" aria-hidden="true">↺</span>
+            Click to reveal
+          </div>
+        </div>
+        <div class="flip-back">
+          <div class="flip-back-title">Dogs &amp; Cats Most Affected</div>
+          <div class="flip-back-text">
+            Dogs and cats are the primary species affected due to their
+            <strong>metabolic sensitivity</strong> to cholecalciferol.
+            Cats may be slightly more sensitive than dogs. Unlike rodents,
+            pets <span class="highlight">lack adaptive mechanisms</span>
+            to tolerate large vitamin D3 doses — which is why cholecalciferol
+            is effective as a rodenticide but dangerous to companion animals.
+          </div>
+          <div class="flip-back-close" aria-hidden="true">click to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 — Toxic Doses -->
+    <div
+      class="flip-card"
+      role="listitem"
+      tabindex="0"
+      aria-label="Toxic dose thresholds — click to flip"
+      onclick="flipCard(this)"
+      onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flipCard(this)}"
+    >
+      <div class="flip-inner">
+        <div class="flip-front">
+          <div class="flip-front-accent" aria-hidden="true"></div>
+          <span class="flip-icon" aria-hidden="true">⚖️</span>
+          <div class="flip-label">Toxic Doses</div>
+          <div class="flip-hint">
+            <span class="flip-hint-icon" aria-hidden="true">↺</span>
+            Click to reveal
+          </div>
+        </div>
+        <div class="flip-back">
+          <div class="flip-back-title">Dose Thresholds</div>
+          <div class="flip-back-text">
+            <span class="warn">Toxic: &gt;0.5 mg/kg</span><br>
+            <span class="danger">Lethal: ~10–15 mg/kg</span><br><br>
+            The therapeutic window is
+            <strong>extremely narrow</strong> — the toxic dose is only
+            slightly above supplemental ranges, making accidental overdose
+            dangerously easy. A single bait block can exceed the toxic
+            threshold in a small dog.
+          </div>
+          <div class="flip-back-close" aria-hidden="true">click to flip back</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── Exposure Sources ── -->
+  <div class="section-label">Common Exposure Sources</div>
+
+  <div
+    class="sources-strip"
+    role="list"
+    aria-label="Common cholecalciferol exposure sources"
+  >
+
+    <div class="source-card" role="listitem">
+      <span class="source-icon" aria-hidden="true">🐭</span>
+      <div>
+        <div class="source-name">Rodenticide Bait Products</div>
+        <div class="source-detail">
+          Quintox®, Rampage®, and other cholecalciferol-based products.
+          Found in garages, storage areas, and agricultural settings.
+          High-dose formulations — small amounts are sufficient for toxicosis.
+        </div>
+      </div>
+    </div>
+
+    <div class="source-card" role="listitem">
+      <span class="source-icon" aria-hidden="true">🧴</span>
+      <div>
+        <div class="source-name">Human Vitamin D3 Supplements</div>
+        <div class="source-detail">
+          Over-the-counter and prescription D3 capsules, tablets, and
+          drops. Commonly found in homes. High-potency formulations
+          (e.g., 5,000–50,000 IU) pose greatest risk if ingested by pets.
+        </div>
+      </div>
+    </div>
+
+    <div class="source-card" role="listitem">
+      <span class="source-icon" aria-hidden="true">🥛</span>
+      <div>
+        <div class="source-name">Fortified Foods</div>
+        <div class="source-detail">
+          Some fortified human foods — milk, cereals, and dairy products —
+          contain added vitamin D3. Risk is generally lower unless very
+          large amounts are consumed, but contributes to cumulative load.
+        </div>
+      </div>
+    </div>
+
+    <div class="source-card" role="listitem">
+      <span class="source-icon" aria-hidden="true">🩺</span>
+      <div>
+        <div class="source-name">Veterinary Formulations</div>
+        <div class="source-detail">
+          Prescription vitamin D products used in veterinary medicine.
+          Miscalculated dosing or owner administration errors can lead
+          to iatrogenic toxicosis. Always verify dose calculations carefully.
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── Dose Bar ── -->
+  <div class="section-label">Dose–Response Relationship</div>
+
+  <div class="dose-card" role="region" aria-label="Dose response visual">
+    <div class="dose-card-title">
+      <span aria-hidden="true">📊</span>
+      Cholecalciferol — Safe to Lethal Range
+    </div>
+
+    <div
+      class="dose-bar-track"
+      role="img"
+      aria-label="Dose bar showing safe range below 0.5 mg per kg, toxic range from 0.5 to 10 mg per kg, and lethal range above 10 mg per kg"
+    >
+      <div class="dose-segment safe">Safe</div>
+      <div class="dose-segment toxic">Toxic</div>
+      <div class="dose-segment lethal">Lethal</div>
+    </div>
+
+    <div class="dose-markers" aria-hidden="true">
+      <span>0 mg/kg</span>
+      <span>0.5 mg/kg — toxic threshold</span>
+      <span>10–15 mg/kg — lethal</span>
+    </div>
+
+    <div class="dose-legend" aria-label="Dose bar legend">
+      <div class="dose-legend-item">
+        <div class="dose-swatch safe" aria-hidden="true"></div>
+        <span>Safe / Therapeutic</span>
+      </div>
+      <div class="dose-legend-item">
+        <div class="dose-swatch toxic" aria-hidden="true"></div>
+        <span>Toxic (&gt;0.5 mg/kg)</span>
+      </div>
+      <div class="dose-legend-item">
+        <div class="dose-swatch lethal" aria-hidden="true"></div>
+        <span>Lethal (~10–15 mg/kg)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Callouts ── -->
+  <div class="callout-amber" role="note" aria-label="Clinical warning">
+    <strong>⚠ Clinical warning:</strong> The narrow gap between the toxic
+    and lethal dose means a dog presenting with early toxicosis may
+    deteriorate rapidly. <strong>Time-to-treatment is critical.</strong>
+    Do not wait for confirmed lab results before initiating supportive care
+    if exposure history and clinical signs are consistent.
+  </div>
+
+  <div class="callout-teal" role="note" aria-label="Key takeaway">
+    <strong>Key takeaway:</strong> Cholecalciferol is uniquely dangerous
+    because its mechanism of action is <strong>delayed</strong> — signs do
+    not appear for 36–48 hours after ingestion, meaning the animal may
+    appear clinically normal at initial presentation even with a potentially
+    lethal dose on board. Exposure history is the most important diagnostic
+    clue in the early window.
+  </div>
+
+</main>
+
+<!-- ── JavaScript ── -->
+<script>
+
+  function flipCard(card) {
+    card.classList.toggle('flipped');
+    const isFlipped = card.classList.contains('flipped');
+    card.setAttribute(
+      'aria-label',
+      card.getAttribute('aria-label').replace(
+        isFlipped ? 'click to flip' : 'click to flip back',
+        isFlipped ? 'click to flip back' : 'click to flip'
+      )
+    );
+  }
+
+</script>
+</body>
+</html>
+
+							<script>
+                            	
+							</script>
+                        </body>
+                        </html>
+                    
